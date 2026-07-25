@@ -1,0 +1,6 @@
+refs/
+__pycache__/
+*.so
+build/
+*:Zone.Identifier
+.DS_Store
